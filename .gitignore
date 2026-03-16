@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Large Model Files (Serialized)
+# Note: These are large and often better handled via Git LFS or external storage
+modele_recidive.joblib
+scaler.joblib
+colonnes_modele.joblib
+
+# OS
+.DS_Store
+Thumbs.db
